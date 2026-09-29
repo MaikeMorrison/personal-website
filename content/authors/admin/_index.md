@@ -64,7 +64,7 @@ user_groups:
 - Visitors
 ---
 
-I am currently an [Omidyar Postdoctoral Fellow](https://santafe.edu/people/profile/maike-morrison) at the [Santa Fe Institute](https://santafe.edu/) in Santa Fe, New Mexico. I build mathematical tools to answer biological questions, with a focus on population genetics, biodiversity, microbiomes, and cancer. 
+I am currently an [Omidyar Postdoctoral Fellow](https://santafe.edu/people/profile/maike-morrison) at the [Santa Fe Institute](https://santafe.edu/) in Santa Fe, New Mexico, with [Graham Coop](https://gcbias.org/people/) at UC Davis as an external mentor. I build mathematical tools to answer biological questions, with a focus on population genetics, biodiversity, microbiomes, and cancer. 
 
 In August 2025, I graduated with a PhD in Ecology and Evolutionary Biology from Stanford University, where I worked with [Noah Rosenberg](https://rosenberglab.stanford.edu/). In May 2020, I graduated from the University of Texas at Austin with a BS in Mathematics through the [Dean's Scholars Honors Program](http://deansscholars.org/). My undergraduate research was advised by [Mark Kirkpatrick](https://kirkpatricklab.org/) and [Lauren Ancel Meyers](http://www.bio.utexas.edu/research/meyers/index.html).
 
