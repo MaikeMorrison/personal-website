@@ -33,6 +33,19 @@ date_format = "Jan 2006"
 
 
 [[experience]]
+  title = "How should we measure trait polygenicity?"
+  company = ""
+  company_url = ""
+  location = "Santa Fe Institute"
+  date_start = "2026-07-01"
+  date_end = ""
+  description = """
+  I showed that four previously proposed polygenicity measures are all special cases of the Hill numbers, a family of diversity statistics from ecology that can be tuned to emphasize either many small-effect variants or a few large-effect ones. I also showed that the Hill numbers are the only measures that can be interpreted as an "effective number" of variants. This work links the study of polygenicity to decades of work on ecological diversity and gives researchers a way to interpret and choose among polygenicity measures. 
+
+  **Check out my [preprint on the arXiv!](https://arxiv.org/abs/2610.10825)**
+  """
+
+[[experience]]
   title = "How many recent genetic or genealogical ancestors are shared between individuals from different parts of the world?"
   company = ""
   company_url = ""
